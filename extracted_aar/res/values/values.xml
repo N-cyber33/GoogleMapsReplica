@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding='utf-8' standalone='no'?>
+<resources>
+<!-- java/com/google/android/gmscore/integ/client/maps3d/res/values/strings.xml -->
+<eat-comment/>
+<string name="maps3d_lat_lng_alt_format" description="Format string for displaying a latitude, longitude, and altitude. [CHAR LIMIT=50]">Lat: %1$.2f, Lng: %2$.2f Alt: %3$.2f</string>
+<string name="maps3d_loading" description="Text shown when the map is loading. [CHAR LIMIT=20]">Loading…</string>
+<!-- java/com/google/android/gmscore/integ/client/maps3d/res/values/maps3d_attrs.xml -->
+<eat-comment/>
+<declare-styleable name="Map3DViewAttrs">
+<attr name="defaultUiDisabled" format="boolean"/>
+
+<attr name="centerLat" format="float"/>
+
+<attr name="centerLng" format="float"/>
+
+<attr name="centerAlt" format="float"/>
+
+<attr name="heading" format="float"/>
+
+<attr name="tilt" format="float"/>
+
+<attr name="range" format="float"/>
+
+<attr name="roll" format="float"/>
+
+<attr name="minAltitude" format="float"/>
+
+<attr name="maxAltitude" format="float"/>
+
+<attr name="minHeading" format="float"/>
+
+<attr name="maxHeading" format="float"/>
+
+<attr name="minTilt" format="float"/>
+
+<attr name="maxTilt" format="float"/>
+
+<attr name="northeastLat" format="float"/>
+
+<attr name="northeastLng" format="float"/>
+
+<attr name="southwestLat" format="float"/>
+
+<attr name="southwestLng" format="float"/>
+<attr name="mode">
+<enum name="hybrid" value="1"/>
+
+<enum name="satellite" value="2"/>
+
+</attr>
+
+<attr name="mapId" format="string"/>
+</declare-styleable>
+</resources>
